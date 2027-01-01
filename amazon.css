@@ -1,0 +1,217 @@
+
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #e3e6e6;
+}
+
+/* Navigation Bar */
+header {
+    background-color: #131921;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 20px;
+    gap: 15px;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+    color: white;
+}
+
+.logo span {
+    color: #ff9900;
+    font-size: 16px;
+}
+
+.location p,
+.account p,
+.orders p {
+    font-size: 12px;
+}
+
+.location h4,
+.account h4,
+.orders h4 {
+    font-size: 14px;
+}
+
+.search {
+    display: flex;
+    flex: 1;
+    height: 40px;
+    max-width: 650px;
+}
+
+.search select {
+    width: 55px;
+    border: none;
+    background: #ddd;
+}
+
+.search input {
+    flex: 1;
+    padding: 10px;
+    border: none;
+    outline: none;
+}
+
+.search button {
+    width: 50px;
+    background: #febd69;
+    border: none;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+.cart {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* Second Navigation */
+nav {
+    background-color: #232f3e;
+    padding: 14px;
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+/* Banner */
+.banner {
+    background: linear-gradient(
+        90deg,
+        #dceeff,
+        #f9e7d0
+    );
+    text-align: center;
+    padding: 65px 20px;
+    margin: 15px;
+}
+
+.banner h1 {
+    font-size: 38px;
+    color: #131921;
+}
+
+.banner p {
+    margin: 15px;
+    font-size: 18px;
+}
+
+.banner button {
+    background-color: #ff9900;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* Product Section */
+.products {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    padding: 20px;
+}
+
+.product-card {
+    background-color: white;
+    padding: 20px;
+    text-align: center;
+    border-radius: 5px;
+    box-shadow: 0 2px 5px #ccc;
+}
+
+.product-card h2 {
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.product-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: contain;
+}
+
+.product-card p {
+    margin: 12px;
+    font-size: 16px;
+}
+
+.product-card h3 {
+    color: #b12704;
+    margin-bottom: 15px;
+}
+
+.product-card button {
+    background-color: #ffd814;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.product-card button:hover {
+    background-color: #f7ca00;
+}
+
+/* Footer */
+footer {
+    background-color: #131921;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    margin-top: 20px;
+}
+
+footer h2 {
+    margin-bottom: 15px;
+}
+
+footer p {
+    margin: 8px;
+}
+
+/* Responsive Design */
+@media (max-width: 900px) {
+    .products {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    header {
+        flex-wrap: wrap;
+    }
+}
+
+@media (max-width: 550px) {
+    .products {
+        grid-template-columns: 1fr;
+    }
+
+    .search {
+        order: 1;
+        flex-basis: 100%;
+    }
+
+    nav {
+        gap: 12px;
+    }
+}
